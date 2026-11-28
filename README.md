@@ -8,7 +8,7 @@ Edith Alessandra Gomez Sanchez
 
 Sahory Estrada Trejo
 
-[Tu nombre]
+Angel David Quiñonez Figueroa
 
 Profesor: Dr. José Luis Medina Jiménez
 
